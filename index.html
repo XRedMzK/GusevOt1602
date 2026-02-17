@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Эпохометр SPA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="era-old">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">E10</span>
+          <div>
+            <h1>Эпохометр Tools</h1>
+            <p>SPA-приложение с набором полезных модулей</p>
+          </div>
+        </div>
+
+        <label class="era-toggle" for="eraToggle" aria-label="Переключить эпоху">
+          <span class="era-label old">Старая эпоха</span>
+          <input id="eraToggle" type="checkbox" />
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+          <span class="era-label new">Новая эпоха</span>
+        </label>
+      </header>
+
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <h2>Модули приложения</h2>
+          <p>10 инструментов в одном SPA</p>
+        </div>
+        <nav id="navigation" class="nav"></nav>
+      </aside>
+
+      <main id="pageRoot" class="page-root" aria-live="polite"></main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
